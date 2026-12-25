@@ -1,0 +1,17 @@
+# Local configuration
+settings.dat
+*.user
+*.suo
+.env
+.env.*
+*.pem
+*.pfx
+*.log
+# Local builds
+.vs/
+bin/
+obj/
+*.exe
+*.pdb
+Thumbs.db
+Desktop.ini
